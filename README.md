@@ -1,19 +1,8 @@
 # Sebastian Ortiz
 
-Java backend engineer with **4 years** of experience building microservices, middleware, and event-driven systems with **Spring Boot**, **Apache Kafka**, and **Redis**. My engineering focus is on clean domain boundaries (**Hexagonal Architecture**, **DDD**, **CQRS**), stateless API security (**OAuth2 / JWT**), high-reliability testing (**Testcontainers**, **JUnit 5**), and containerized deployments on **Red Hat OpenShift** and **AWS EKS**.
+Java backend engineer with 4 years building microservices and event-driven systems with Spring Boot, Kafka, and Redis. Hands-on experience with hexagonal architecture and DDD, API security with OAuth2/JWT, and containerized deployments on OpenShift and AWS EKS.
 
-## Featured Projects
-
-| Project | Architecture & Highlights | Stack |
-| :--- | :--- | :--- |
-| **[KuroPay](https://github.com/SebastianOrtiz2194/kuropay)** | Digital wallet backend (work in progress) built around correctness under concurrency: **row locks taken in a fixed order**, **idempotency keys enforced by PostgreSQL**, a **transactional outbox**, RFC 9457 errors and a JWT resource server. Each guarantee has a concurrency test against a real PostgreSQL. | `Java 25` `Spring Boot 4` `PostgreSQL` `Redis` `Testcontainers` `ArchUnit` |
-| **[HexOrders](https://github.com/SebastianOrtiz2194/hexorders)** | Open-source Order Management System built with **Hexagonal Architecture (Ports & Adapters)**, **DDD**, and **CQRS**. Features a framework-free domain state machine, Kafka event broadcasting with automatic Redis cache warm-up, OAuth2/JWT security, OpenTelemetry/Zipkin distributed tracing, and Testcontainers suites. | `Java 21` `Spring Boot 3` `Kafka` `Redis` `PostgreSQL` `Zipkin` `Testcontainers` |
-| **[KuraFlow](https://github.com/SebastianOrtiz2194/kuraflow)** | Full-stack language learning platform (English CEFR & Japanese JLPT) composed of **five microservices behind a Spring Cloud Gateway**. Includes an SM-2 spaced-repetition engine, Kafka-driven notifications, Redis sorted-set leaderboards, Flyway migrations, Next.js PWA frontend, and GitHub Actions CI. | `Java 21` `Spring Boot 3` `Spring Cloud Gateway` `Kafka` `PostgreSQL` `Redis` `Next.js` |
-| **[store-tracker](https://github.com/SebastianOrtiz2194/store-tracker)** | Retail visit & purchase tracking backend structured as a **Spring Modulith**, enforcing strict bounded-context boundaries with ArchUnit on every build and integration-tested with Testcontainers. | `Java 21` `Spring Boot 3` `Spring Modulith` `ArchUnit` `PostgreSQL` `Flyway` `Testcontainers` |
-
----
-
-## Technical Stack
+Open to backend roles in Japan (Tokyo, Nagoya, Osaka, hybrid or remote) and to remote roles worldwide.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
@@ -27,16 +16,3 @@ Java backend engineer with **4 years** of experience building microservices, mid
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
-
----
-
-## GitHub Activity
-
-<p align="left">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SebastianOrtiz2194&theme=default" alt="Profile summary" width="100%" />
-</p>
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=SebastianOrtiz2194" alt="GitHub streak" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SebastianOrtiz2194&theme=default" alt="Top languages by repo" height="165" />
-</p>
